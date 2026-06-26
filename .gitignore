@@ -1,0 +1,126 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so they can be injected with
+#  custom metadata.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nosenv/
+.pytest_cache/
+.mypy_cache/
+.run/
+vibe/
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Local databases and SQLite files (runs caches, test databases)
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Large ONNX models (automatically downloaded by the app, ~30MB total)
+models/*.onnx
+
+# Temporary test/audit runs
+audit_run/*
+!audit_run/.gitkeep
+
+# Sensitive personal information, API keys, credentials, and private keys
+.env
+.env.*
+.venv
+*.key
+*.pem
+*.pub
+*.ppk
+*.p12
+*.pfx
+*.asc
+id_rsa
+id_rsa.pub
+id_dsa
+id_ecdsa
+id_ed25519
+authorized_keys
+known_hosts
+# Specific secrets/credentials files
+secrets.json
+credentials.json
+client_secrets.json
+*creds*
+*credentials*
+*secret*.json
+*secret*.yml
+*secret*.yaml
+*secret*.xml
+*secret*.txt
+*private*.json
+*private*.yml
+*private*.yaml
+*private*.txt
+*password*.json
+*password*.txt
+
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs/Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
